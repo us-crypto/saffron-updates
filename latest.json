@@ -1,0 +1,17 @@
+{
+  "latestVersion": "1.7.13",
+  "minSupportedVersion": "1.7.12",
+  "androidDirectUrl": "https://raw.githubusercontent.com/us-crypto/saffron-updates/main/saffron.apk",
+  "androidDirectSize": 43267448,
+  "notes": {
+    "en": "New: scan a product's barcode (or type its ingredients) and see a 0-100 health score with the good and the bad points. Small fixes.",
+    "fa": "جدید: بارکد محصول را اسکن کن (یا ترکیبات را بنویس) و امتیاز سلامت ۰ تا ۱۰۰ را همراه با نکته‌های خوب و بد ببین. رفع چند ایراد کوچک."
+  },
+  "stores": {
+    "play": {
+      "version": "1.7.12",
+      "versionCode": 27,
+      "url": "https://play.google.com/store/apps/details?id=com.mavericksmith.saffron"
+    }
+  }
+}
