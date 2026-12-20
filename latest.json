@@ -1,0 +1,17 @@
+{
+  "latestVersion": "1.7.15",
+  "minSupportedVersion": "1.7.12",
+  "androidDirectUrl": "https://raw.githubusercontent.com/us-crypto/saffron-updates/main/saffron.apk",
+  "androidDirectSize": 43289472,
+  "notes": {
+    "en": "New: a better search engine and a food health scanner that rates every ingredient from 0 to 10, in your own language.",
+    "fa": "جدید: موتور جستجوی بهتر و اسکنر سلامت غذا که تک‌تک ترکیبات را از ۰ تا ۱۰ امتیاز می‌دهد، به زبان خودت."
+  },
+  "stores": {
+    "play": {
+      "version": "1.7.14",
+      "versionCode": 29,
+      "url": "https://play.google.com/store/apps/details?id=com.mavericksmith.saffron"
+    }
+  }
+}
