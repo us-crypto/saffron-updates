@@ -9,8 +9,8 @@
   },
   "stores": {
     "play": {
-      "version": "1.7.14",
-      "versionCode": 29,
+      "version": "1.7.15",
+      "versionCode": 30,
       "url": "https://play.google.com/store/apps/details?id=com.mavericksmith.saffron"
     }
   }
